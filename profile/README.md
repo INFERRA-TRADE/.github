@@ -1,3 +1,5 @@
+![Inferra](https://raw.githubusercontent.com/INFERRA-TRADE/.github/main/profile/banner.png)
+
 # Inferra
 
 **The price layer for GPU compute.**
